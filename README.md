@@ -12,7 +12,7 @@ My background in experimental infectious disease research and microbiology drive
 - **Antimicrobial Resistance (AMR):** Detection and characterization of AMR from whole-genome sequencing data
 - **Microbial Genomics:** Genomic analysis of bacterial pathogens, including *N. gonorrhoeae*, *B. pseudomallei*, *A. baumannii*, *E. coli*, *K. pneumoniae*, *P. aeruginosa*, *S. aureus*, and *S. epidermidis*
 - **Metagenomics & Microbiome:** Exploring microbial communities, their composition, diversity, and functional potential
-- **Viral Genomics:** Genomic analysis of viral pathogens, including Mpox virus
+- **Viral Genomics:** Genomic analysis of viral pathogens, including Mpox virus and bacteriophages
 - **Wet Lab Microbiology:** Hands-on experience in molecular biology techniques, bacterial culture, bacteriophage isolation and purification, DNA extraction, and characterization
 
 ### 🛠️ Tools & Technologies
