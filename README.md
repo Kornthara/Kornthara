@@ -4,21 +4,34 @@
 
 🏛️ Association of Public Health Laboratories (APHL)
 
-I work at the bench and at the terminal: from handling bacterial isolates and sequencing them to building reproducible pipelines that turn reads into answers for public health.
+I work at both the bench and the terminal — from hands-on microbiology and bacterial genome sequencing to developing reproducible bioinformatics workflows that turn genomic data into meaningful insights for public health.
 
-### 🔬 What I work on
-- Bacterial genome assembly from paired-end Illumina data
-- SNP calling and phylogenetics for outbreak investigation
-- Antimicrobial resistance (AMR) detection from whole-genome sequencing
-- Pathogen genomics, including *Neisseria*
+My background in experimental infectious disease research and microbiology drives my interest in computational biology. I enjoy connecting what happens in the lab with what we discover through genomic data.
 
-### 🛠️ Tools I use
-![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
+### 🔬 Research Interests
+- **Pathogen Genomics:** Bacterial genome assembly, SNP analysis, and phylogenetics
+- **Genomic Epidemiology:** Applying genomic data to support pathogen surveillance and outbreak investigations
+- **Antimicrobial Resistance (AMR):** Detection and characterization of AMR from whole-genome sequencing data
+- **Microbial Genomics:** Genomic analysis of bacterial pathogens, including *N. gonorrhoeae*, *B. pseudomallei*, *A. baumannii*, *E. coli*, *K. pneumoniae*, *P. aeruginosa*, *S. aureus*, and *S. epidermidis*
+- **Metagenomics & Microbiome:** Exploring microbial communities, their composition, diversity, and functional potential
+- **Viral Genomics:** Genomic analysis of viral pathogens, including Mpox virus
+- **Wet Lab Microbiology:** Hands-on experience in molecular biology techniques, bacterial culture, bacteriophage isolation and purification, DNA extraction, and characterization
+
+### 🛠️ Tools & Technologies
+**Programming & Scripting**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+
+**Workflow & Computing**
+
+![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
+![Snakemake](https://img.shields.io/badge/Snakemake-039475?style=flat)
+
+**Sequencing & AMR Analysis**
+
+![Illumina](https://img.shields.io/badge/Illumina-FFA500?style=flat)
+![Oxford Nanopore](https://img.shields.io/badge/Oxford%20Nanopore-0084A9?style=flat)
 
 ### 📌 Projects
 - [wf-paired-end-illumina-assembly](https://github.com/Kornthara/wf-paired-end-illumina-assembly-kornthara): pathogen-agnostic Nextflow workflow for assembling Illumina paired-end genomes
