@@ -25,11 +25,19 @@ My background in experimental infectious disease research and microbiology drive
 
 ![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat&logo=nextflow&logoColor=white)
 ![Snakemake](https://img.shields.io/badge/Snakemake-039475?style=flat)
+![Conda](https://img.shields.io/badge/Conda-44A833?style=flat&logo=anaconda&logoColor=white)
+![Linux / CLI](https://img.shields.io/badge/Linux%20%2F%20CLI-333333?style=flat&logo=linux&logoColor=white)
 
-**Sequencing & AMR Analysis**
+**Sequencing Technologies**
 
 ![Illumina](https://img.shields.io/badge/Illumina-FFA500?style=flat)
 ![Oxford Nanopore](https://img.shields.io/badge/Oxford%20Nanopore-0084A9?style=flat)
+
+**Genomic Analysis**
+
+![Bacterial WGS](https://img.shields.io/badge/Bacterial%20WGS-8E44AD?style=flat)
+![Phylogenetics](https://img.shields.io/badge/Phylogenetics-2E86C1?style=flat)
+![AMR Analysis](https://img.shields.io/badge/AMR%20Analysis-C0392B?style=flat)
 
 ### 📫 Find me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kornthara-kawang-phd-349a00116/)
