@@ -43,3 +43,7 @@ My background in experimental infectious disease research and microbiology drive
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kornthara-kawang-phd-349a00116/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--5546--5556-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-5546-5556)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=0t3Bj4oAAAAJ&hl=en)
+
+---
+
+💚 *Bridging wet lab science and bioinformatics for better public health.*
