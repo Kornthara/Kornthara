@@ -2,8 +2,6 @@
 
 🧬 **Bioinformatician in public health who loves the wet lab.**
 
-🏛️ Association of Public Health Laboratories (APHL)
-
 I work at both the bench and the terminal — from hands-on microbiology and bacterial genome sequencing to developing reproducible bioinformatics workflows that turn genomic data into meaningful insights for public health.
 
 My background in experimental infectious disease research and microbiology drives my interest in computational biology. I enjoy connecting what happens in the lab with what we discover through genomic data.
@@ -32,12 +30,6 @@ My background in experimental infectious disease research and microbiology drive
 
 ![Illumina](https://img.shields.io/badge/Illumina-FFA500?style=flat)
 ![Oxford Nanopore](https://img.shields.io/badge/Oxford%20Nanopore-0084A9?style=flat)
-
-### 📌 Projects
-- [wf-paired-end-illumina-assembly](https://github.com/Kornthara/wf-paired-end-illumina-assembly-kornthara): pathogen-agnostic Nextflow workflow for assembling Illumina paired-end genomes
-- [wf-assembly-snps](https://github.com/Kornthara/wf-assembly-snps-final-nextflow-run-kornthara): SNP distances and phylogeny from genome assemblies
-- [neissflow](https://github.com/Kornthara/neissflow-kornthara): genomic analysis pipeline for *Neisseria*
-- [ARDaP](https://github.com/Kornthara/ARDaP-kornthara): comprehensive antimicrobial resistance detection from WGS data
 
 ### 📫 Find me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kornthara-kawang-phd-349a00116/)
